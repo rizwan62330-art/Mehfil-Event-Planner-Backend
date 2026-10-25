@@ -7,7 +7,7 @@ return [
     'allowed_methods' => ['*'],
 
     'allowed_origins' => [
-        'https://mehfil-event-planner.vercel.app/',
+        'https://mehfil-event-planner.vercel.app',
         'http://localhost:5173',
     ],
 
