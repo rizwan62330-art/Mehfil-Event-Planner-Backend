@@ -82,4 +82,16 @@ class AuthAndReviewTest extends TestCase
                 'comment' => 'A beautiful venue with excellent service.',
             ]);
     }
+
+    public function test_listing_page_includes_the_review_form(): void
+    {
+        $listing = Listing::factory()->create(['name' => 'Pearl Courtyard']);
+
+        $this->get("/listings/{$listing->id}")
+            ->assertOk()
+            ->assertSee('Pearl Courtyard')
+            ->assertSee('Write a review')
+            ->assertSee('Submit review')
+            ->assertSee('Your rating');
+    }
 }

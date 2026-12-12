@@ -47,6 +47,7 @@
      <h2 class="mt-2 text-xl font-bold" x-text="listing.name"></h2>
      <p class="mt-1 text-sm text-stone-500" x-text="`${listing.address}, ${listing.city}`"></p>
      <p class="mt-4 font-bold text-emerald-950" x-text="`PKR ${Number(listing.starting_price).toLocaleString('en-PK')}`"></p>
+     <a :href="`/listings/${listing.id}`" class="mt-4 inline-flex text-sm font-semibold text-emerald-900 underline-offset-2 hover:underline">Reviews and details</a>
     </div>
    </article>
   </template>
